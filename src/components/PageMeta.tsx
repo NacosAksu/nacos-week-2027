@@ -13,7 +13,7 @@ interface Meta {
 const home: Meta = {
   title: 'NACOS Week 2027: Confluence | NACOS AKSU',
   description:
-    'NACOS Week 2027: Confluence at Akwa Ibom State University, February 2027. Four tracks (energy, finance, oil and gas, and medicine) and five events: Hackathon, Tech Conference, Football, Fashion & Pageantry and the Dinner & Award Night.',
+    'NACOS Week 2027: Confluence at Akwa Ibom State University, 22 to 26 February 2027. Four tracks (energy, finance, oil and gas, and medicine) and six events: Hackathon, Football, Fashion & Pageantry, the Dinner & Award Night, Tech Conference Day and the Trade Fair.',
   canonical: '/'
 };
 
@@ -42,13 +42,13 @@ const pages: Record<string, Meta> = {
   '/programme': {
     title: 'Programme | NACOS Week 2027',
     description:
-      'The five events of NACOS Week 2027: the Hackathon, Tech Conference Day, the Football Tournament, Fashion & Pageantry and the Dinner & Award Night.',
+      'The calendar and six events of NACOS Week 2027, 22 to 26 February: the Hackathon, the Football Tournament, Fashion & Pageantry, the Dinner & Award Night, Tech Conference Day and the Trade Fair.',
     canonical: '/programme'
   },
   '/hackathon': {
     title: 'The Confluence Hackathon | NACOS Week 2027',
     description:
-      'Student teams build software against briefs set by sector partners. A 4-week bootcamp with mentors, ending in a demo in front of judges on Conference Day.',
+      'Student teams build software against briefs set by sector partners. Four weeks of building with mentors from 23 January, ending in finalist pitches on Conference Day, 26 February 2027.',
     canonical: '/hackathon'
   },
   '/partner': {

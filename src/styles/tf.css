@@ -435,6 +435,26 @@ html.menu-open, html.menu-open body { overflow: hidden; }
   .tf-agenda li { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 1.3fr); gap: 2rem; align-items: baseline; }
   .tf-agenda__text { grid-column: auto; }
 }
+/* Week calendar and run of show: a date or time in place of the big number */
+.tf-agenda--dates .tf-agenda__n { font-size: 1rem; letter-spacing: -0.01em; line-height: 1.35; color: #fff; }
+.tf-agenda--dates .tf-agenda__name { font-size: clamp(1.375rem, 1rem + 1vw, 1.875rem); }
+#calendar .tf-agenda__mark { white-space: nowrap; }
+.tf-agenda--dates .tf-agenda__n small { display: block; margin-top: 0.3rem; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #71717A; }
+.tf-agenda--dates .tf-agenda__n small.is-fixed { color: var(--accent-pastel); }
+.tf-agenda--compact li { padding-block: 1rem; }
+.tf-agenda--compact .tf-agenda__name { font-size: clamp(1.0625rem, 1rem + 0.5vw, 1.375rem); letter-spacing: -0.02em; line-height: 1.3; color: #fff; }
+@media (max-width: 899px) {
+  .tf-agenda--dates li { grid-template-columns: minmax(0, 1fr); }
+  .tf-agenda--dates .tf-agenda__text { grid-column: 1; }
+  .tf-agenda--compact li { grid-template-columns: 3.5rem minmax(0, 1fr); }
+}
+@media (min-width: 900px) {
+  .tf-agenda--dates li { grid-template-columns: 13rem minmax(0, 1.2fr) minmax(0, 1fr); }
+  .tf-agenda--compact li { grid-template-columns: 11rem minmax(0, 1fr); }
+}
+.tf-agenda__note { margin-top: 1.5rem; font-size: 0.9375rem; line-height: 1.5; color: #A1A1AA; max-width: 60ch; }
+.tf-agenda__sub { margin-top: clamp(3rem, 6vw, 5rem); font-size: clamp(1.5rem, 1rem + 1.6vw, 2.25rem); font-weight: 600; letter-spacing: -0.04em; }
+
 .tf-facts { display: grid; gap: 1.25rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 @media (min-width: 900px) { .tf-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; } }
 .tf-facts li { font-size: 1rem; line-height: 1.5; color: #D4D4D8; }

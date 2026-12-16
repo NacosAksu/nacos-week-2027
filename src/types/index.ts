@@ -12,6 +12,7 @@ export interface ProgrammeDays {
   football: string;
   fashion: string;
   conference: string;
+  tradeFair: string;
   dinner: string;
 }
 

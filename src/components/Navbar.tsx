@@ -188,7 +188,7 @@ export const Navbar: React.FC = () => {
               </Link>
               <Link to="/programme" className="nav-dropdown__item" role="menuitem" onClick={closeMenu}>
                 <div className="nav-dropdown__item-title">Programme</div>
-                <div className="nav-dropdown__item-desc">The five events of the week</div>
+                <div className="nav-dropdown__item-desc">The six events and the calendar</div>
               </Link>
               <Link to="/hackathon" className="nav-dropdown__item" role="menuitem" onClick={closeMenu}>
                 <div className="nav-dropdown__item-title">Hackathon</div>

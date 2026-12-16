@@ -89,7 +89,8 @@ export const Hero: React.FC = () => {
       </div>
 
       <div className="tf-hero__meta" aria-label="When and where">
-        <span>{event.datesLabel || 'February 2027'}</span>
+        {/* Conference Day, the one fixed date; the full week range is on the Programme page */}
+        <span>26 February 2027</span>
         <span>{event.venue || 'Conference Centre, Perm Site'}</span>
         <span>Ikot Akpaden</span>
       </div>

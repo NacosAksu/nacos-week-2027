@@ -5,7 +5,7 @@ import { Squiggle, Arrow } from './Hero';
 const faqItems = [
   {
     q: 'When exactly is NACOS Week 2027?',
-    a: 'February 2027. The exact dates are being finalised and will be published here first.'
+    a: 'Monday 22 to Friday 26 February 2027, with the hackathon build running from 23 January. Conference Day, Friday 26 February, is fixed. The other dates are proposed, and any change will be published on the Programme page first.'
   },
   {
     q: 'Who can attend?',
@@ -13,11 +13,11 @@ const faqItems = [
   },
   {
     q: 'Does it cost anything?',
-    a: 'No. Admission is free for all AKSU students.'
+    a: 'Admission is free for all AKSU students. The Dinner and Award Night is the one ticketed event; ticket details will be announced.'
   },
   {
     q: 'Who can join the hackathon?',
-    a: 'Eligibility and team rules are published with hackathon registration, which opens before the bootcamp starts.'
+    a: 'AKSU students, in teams of 3 to 5. Registration opens by 4 January 2027, and the full rules come with it.'
   },
   {
     q: 'Who owns what we build at the hackathon?',

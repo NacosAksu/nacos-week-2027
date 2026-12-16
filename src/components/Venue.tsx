@@ -16,7 +16,9 @@ export const Venue: React.FC = () => {
             Akwa Ibom State University, <span>{event.location}</span>
           </p>
           <p>
-            The main hall seats 500. Open-crowd events (Football, Fashion &amp; Pageantry) use other grounds on campus, announced with the programme.
+            Conference Day and the Trade Fair are at the University Conference Centre. The Football Tournament is
+            planned for the AKSU mini stadium, and Fashion &amp; Pageantry and the Dinner &amp; Award Night for
+            Alchemy Lounge, with transport from campus. Venues are being confirmed with the university.
           </p>
           <a
             className="link"

@@ -3,19 +3,21 @@ import { SiteConfig } from '../types';
 export const siteConfig: SiteConfig = {
   event: {
     start: null, // Set ISO string when date confirmed, e.g. "2027-02-01T10:00:00+01:00"
-    datesLabel: "February 2027",
-    datesNote: "Exact dates to be announced",
+    datesLabel: "22 to 26 February 2027",
+    // Activity Structures doc: only Conference Day is decided, every other slot is a proposal
+    datesNote: "Conference Day is fixed for Friday 26 February 2027. The other dates are proposed and may still change.",
     time: "10:00 AM daily",
     venue: "Conference Centre, Perm Site",
     location: "Ikot Akpaden, Mkpat Enin, Akwa Ibom State"
   },
 
   programme: {
-    hackathon: "",
-    football: "",
-    fashion: "",
-    conference: "",
-    dinner: ""
+    hackathon: "Sat 23 Jan to Sat 20 Feb · finals Fri 26 Feb",
+    football: "Mon 22 to Wed 24 Feb · AKSU mini stadium",
+    fashion: "Tue 23 Feb, evening · Alchemy Lounge",
+    conference: "Fri 26 Feb · University Conference Centre",
+    tradeFair: "Fri 26 Feb, 8:30 to 17:00 · outside the Conference Centre",
+    dinner: "Wed 24 Feb, 18:00 · Alchemy Lounge"
   },
 
   links: {

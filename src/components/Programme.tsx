@@ -9,47 +9,58 @@ export const Programme: React.FC<{ asPage?: boolean }> = ({ asPage = false }) =>
   const Heading = asPage ? 'h1' : 'h2';
   const { programme } = siteConfig;
 
+  // In calendar order. photo is the image path without ".jpg"; each has a "-800" copy beside it.
   const events = [
     {
       name: 'Hackathon',
-      photo: 'hackathon',
+      photo: '/assets/photos/pillar-hackathon',
       photoLabel: 'Hackathon teams at work',
       photoW: '1600',
-      when: programme.hackathon || '4-week bootcamp before the week',
-      text: 'Student teams build solutions against briefs set by sector partners across the 4 industry tracks, then demo to the judges on Conference Day.',
+      when: programme.hackathon,
+      text: 'Teams of 3 to 5 spend four weeks building against briefs from sector partners in the 4 tracks. One finalist per track pitches on Conference Day.',
       to: '/hackathon'
     },
     {
-      name: 'Tech Conference Day',
-      photo: 'conference',
-      photoLabel: 'Tech Conference stage',
-      photoW: '1600',
-      when: programme.conference || 'Conference Centre',
-      text: 'Keynotes and panels in Energy, FinTech, Oil & Gas and Medicine, with the hackathon exhibition and live judging.'
-    },
-    {
       name: 'Football Tournament',
-      photo: 'football',
+      photo: '/assets/photos/pillar-football',
       photoLabel: 'Football tournament',
       photoW: '1080',
-      when: programme.football || 'Open Pavilion / Football Stadium',
-      text: 'An open-crowd inter-faculty tournament drawing on the wider student body across campus.'
+      when: programme.football,
+      text: 'The week\'s biggest crowd. Knockout rounds from Monday, then the final and a female final or exhibition match, with trophy, medals and MVP.'
     },
     {
       name: 'Fashion & Pageantry',
-      photo: 'fashion',
+      photo: '/assets/photos/pillar-fashion',
       photoLabel: 'Fashion & Pageantry runway',
       photoW: '1600',
-      when: programme.fashion || 'February 2027',
-      text: 'Crowns the Royal Council of NACOS AKSU, with runway, student creativity and the selection of campus ambassadors.'
+      when: programme.fashion,
+      text: 'One evening show: a runway for student designers, then the pageant finale and the crowning of the Royal Council of NACOS AKSU.'
     },
     {
       name: 'Dinner & Award Night',
-      photo: 'dinner',
+      photo: '/assets/photos/pillar-dinner',
       photoLabel: 'Dinner & Award Night',
       photoW: '1600',
-      when: programme.dinner || 'February 2027',
-      text: 'A formal evening to dine, network and honour students for character, conduct, academic contribution and leadership.'
+      when: programme.dinner,
+      text: 'A ticketed, dress-code dinner with awards and entertainment, honouring students, partners and patrons.'
+    },
+    {
+      name: 'Tech Conference Day',
+      photo: '/assets/photos/pillar-conference',
+      photoLabel: 'Tech Conference stage',
+      photoW: '1600',
+      when: programme.conference,
+      text: 'The last day of the week: a keynote, sector panels, a Women in Tech panel, the hackathon finals and the closing ceremony.'
+    },
+    {
+      name: 'Trade Fair',
+      photo: '/assets/carousel/slide-09',
+      photoLabel: 'Students at a sponsor\'s booth',
+      photoW: '1600',
+      when: programme.tradeFair,
+      text: 'Sponsors, tech startups, student vendors and a Tech Corner of hackathon projects, open all day outside the Conference Day venue.',
+      to: '/booth',
+      toLabel: 'Book a booth'
     }
   ];
 
@@ -59,11 +70,11 @@ export const Programme: React.FC<{ asPage?: boolean }> = ({ asPage = false }) =>
         <header className="tf-head">
           <div>
             <p className="tf-eyebrow"><Squiggle /> What&apos;s on</p>
-            <Heading id="programme-title" className="tf-title">Five events. One week.</Heading>
+            <Heading id="programme-title" className="tf-title">Six events. One week.</Heading>
           </div>
           <div className="tf-head__side">
             <p className="tf-head__lead">
-              A hackathon, a tech conference, a football tournament, fashion and pageantry, and an awards dinner.
+              A hackathon, a football tournament, fashion and pageantry, an awards dinner, a tech conference and a trade fair.
             </p>
             {!asPage && <Link to="/programme" className="tf-link"><Arrow /> Full programme</Link>}
           </div>
@@ -77,8 +88,8 @@ export const Programme: React.FC<{ asPage?: boolean }> = ({ asPage = false }) =>
                 <span className="tf-card__n">{String(i + 1).padStart(2, '0')}</span>
               </div>
               <ImageSlot
-                src={`/assets/photos/pillar-${e.photo}.jpg`}
-                srcSet={`/assets/photos/pillar-${e.photo}-800.jpg 800w, /assets/photos/pillar-${e.photo}.jpg ${e.photoW}w`}
+                src={`${e.photo}.jpg`}
+                srcSet={`${e.photo}-800.jpg 800w, ${e.photo}.jpg ${e.photoW}w`}
                 sizes="(max-width: 639px) 100vw, (max-width: 999px) 50vw, 33vw"
                 label={e.photoLabel}
                 className="tf-card__photo"
@@ -87,7 +98,7 @@ export const Programme: React.FC<{ asPage?: boolean }> = ({ asPage = false }) =>
                 <p className="tf-card__when">{e.when}</p>
                 <p className="tf-card__text">{e.text}</p>
                 {e.to && (
-                  <Link to={e.to} className="tf-link"><Arrow /> How it works</Link>
+                  <Link to={e.to} className="tf-link"><Arrow /> {e.toLabel ?? 'How it works'}</Link>
                 )}
               </div>
             </li>
